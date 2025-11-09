@@ -1,0 +1,62 @@
+{
+  "profile_name": "Data Scientist",
+  "job_title": "Data Scientist",
+  "alternative_titles": [
+    "Senior Data Scientist",
+    "Data Science Engineer",
+    "ML Engineer",
+    "Machine Learning Engineer",
+    "Applied Scientist",
+    "Research Scientist"
+  ],
+  "required_skills": [
+    "python",
+    "machine learning",
+    "statistics",
+    "data analysis",
+    "sql"
+  ],
+  "preferred_skills": [
+    "pytorch",
+    "tensorflow",
+    "scikit-learn",
+    "pandas",
+    "numpy",
+    "deep learning",
+    "nlp",
+    "computer vision"
+  ],
+  "experience_years": [3, 4, 5],
+  "experience_keywords": [
+    "3 years",
+    "4 years",
+    "5 years",
+    "3+ years",
+    "4+ years",
+    "senior",
+    "mid-level"
+  ],
+  "education_level": "Masters",
+  "education_keywords": [
+    "masters",
+    "master's degree",
+    "ms",
+    "m.s.",
+    "graduate degree",
+    "phd preferred"
+  ],
+  "locations": [
+    "Remote",
+    "New York, NY",
+    "Charlotte, NC",
+    "Chicago, IL",
+    "Seattle, WA",
+    "Boston, MA",
+    "Washington, DC",
+    "Philadelphia, PA",
+    "New Jersey"
+  ],
+  "max_days_old": 2,
+  "minimum_description_length": 200,
+  "minimum_legitimacy_score": 50
+}

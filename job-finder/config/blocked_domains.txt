@@ -1,0 +1,15 @@
+# Blocked domains - known scam sites and low-quality job boards
+# Add one domain per line
+
+# Known scam sites
+scamjobs.com
+fakejobs.net
+
+# Low-quality aggregators that often have outdated/fake postings
+jobrapido.com
+jobisjob.com
+
+# Sites that require payment
+paytoapply.com
+
+# Add suspicious domains here as you discover them
